@@ -3,9 +3,240 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My first repository</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .noto-serif {
+            font-family: "Noto Serif", serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+            font-weight: 400px;
+        }
+        .inter {
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+        }
+    </style>
+    <title>Document</title>
 </head>
-<body>
-    
+<body class="noto-serif">
+    <header>
+        <nav class="flex justify-between items-center mx-36 my-8 inter">
+            <div><img src="./assets/logo.png" alt=""></div>
+            <div class="flex items-center gap-12">
+                <div class="font-bold">Home</div>
+                <div class="text-black/50">Shop</div>
+                <div class="text-black/50">About Us</div>
+                <div class="flex items-center">
+                    <div class="dropdown dropdown-end">
+                        <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+                        <div class="indicator">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" /> </svg>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div>Cart($56)</div>
+            </div>
+        </nav>
+        
+    </header>
+
+    <main class="noto-serif">
+        <section class="flex items-center m-30 mx-48">
+            <div class="w-1/2">
+                <h1 class="font-bold text-6xl">ALWAYS <span class="text-[#E95A08]">FRESH FLOWERS</span></h1>
+                <p class="inter text-black/50 mt-3">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh flowers that are perfect for any occasion. </p>
+            </div>
+            <div><img src="assets/hero-flower.png" alt=""></div>
+        </section>
+        <section>
+            <div>
+                <h1 class="flex justify-center font-bold text-4xl"><span class="text-[#E95A08]">Our</span><span class="ml-2">Plants</span></h1>
+                <p class="inter flex justify-center text-center text-black/50 mt-3">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</p>
+            </div>
+            <div class="inter grid grid-cols-4 gap-none px-30">
+                <div class="card bg-base-100">
+                    <figure class="px-5 pt-10">
+                        <img src="assets/sample-flower-image.png" alt="Flower" class="w-full" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h1 class="text-base font-medium">Lily Blossom</h1>
+                        <p class="font-bold text-xl">20 USD</p>
+                        <button class="btn w-70 rounded-none font-normal btn-block text-white bg-[#E95A08]">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="card bg-base-100">
+                    <figure class="px-5 pt-10">
+                        <img src="assets/sample-flower-image.png" alt="Flower" class="w-full" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h1 class="text-base font-medium">Lily Blossom</h1>
+                        <p class="font-bold text-xl">20 USD</p>
+                        <button class="btn w-70 rounded-none font-normal btn-block text-white bg-[#E95A08]">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="card bg-base-100">
+                    <figure class="px-5 pt-10">
+                        <img src="assets/sample-flower-image.png" alt="Flower" class="w-full" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h1 class="text-base font-medium">Lily Blossom</h1>
+                        <p class="font-bold text-xl">20 USD</p>
+                        <button class="btn w-70 rounded-none font-normal btn-block text-white bg-[#E95A08]">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="card bg-base-100">
+                    <figure class="px-5 pt-10">
+                        <img src="assets/sample-flower-image.png" alt="Flower" class="w-full" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h1 class="text-base font-medium">Lily Blossom</h1>
+                        <p class="font-bold text-xl">20 USD</p>
+                        <button class="btn w-70 rounded-none font-normal btn-block text-white bg-[#E95A08]">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="card bg-base-100">
+                    <figure class="px-5 pt-10">
+                        <img src="assets/sample-flower-image.png" alt="Flower" class="w-full" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h1 class="text-base font-medium">Lily Blossom</h1>
+                        <p class="font-bold text-xl">20 USD</p>
+                        <button class="btn w-70 rounded-none font-normal btn-block text-white bg-[#E95A08]">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="card bg-base-100">
+                    <figure class="px-5 pt-10">
+                        <img src="assets/sample-flower-image.png" alt="Flower" class="w-full" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h1 class="text-base font-medium">Lily Blossom</h1>
+                        <p class="font-bold text-xl">20 USD</p>
+                        <button class="btn w-70 rounded-none font-normal btn-block text-white bg-[#E95A08]">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="card bg-base-100">
+                    <figure class="px-5 pt-10">
+                        <img src="assets/sample-flower-image.png" alt="Flower" class="w-full" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h1 class="text-base font-medium">Lily Blossom</h1>
+                        <p class="font-bold text-xl">20 USD</p>
+                        <button class="btn w-70 rounded-none font-normal btn-block text-white bg-[#E95A08]">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="card bg-base-100">
+                    <figure class="px-5 pt-10">
+                        <img src="assets/sample-flower-image.png" alt="Flower" class="w-full" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h1 class="text-base font-medium">Lily Blossom</h1>
+                        <p class="font-bold text-xl">20 USD</p>
+                        <button class="btn w-70 rounded-none font-normal btn-block text-white bg-[#E95A08]">ADD TO CART</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="flex justify-between items-center mx-36 my-8">
+            <div class="relative mt-32">
+                <img src="assets/flower-store.png" alt="" class="w-full">
+                <img src="assets/trusted-badge.png" alt="" class="absolute -top-28 left-87 right-0 w-72 h-72 drop-shadow-xl">
+            </div>
+            <div class="w-1/2 my-8 mt-32">
+                <h1 class="font-bold text-5xl">Flower & Plants Lover</h1><br>
+                <ul class="inter ml-6">
+                    <li class="list-disc text-black/50">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</li>
+                    <li class="list-disc text-black/50">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</li>
+                    <li class="list-disc text-black/50">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</li>
+                </ul>
+            </div>
+        </section>
+        <section class="mt-32">
+            <div>
+                <h1 class="flex justify-center font-bold text-4xl"><span class="text-[#E95A08]">Latest</span><span class="ml-4">Deals</span></h1>
+                <p class="inter flex justify-center text-center text-black/50 mt-3">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</p>
+            </div>
+        </section>
+        <section class="px-36 py-30 mx-14">
+            <div class="grid grid-cols-1 grid-cols-3 gap-6">
+                <div class="flex flex-col gap-6 col-span-1">
+                    <div class="relative rounded-xl overflow-hidden h-50">
+                        <img src="assets/deal-bloom.png" class="w-full h-full object-cover brightness-75">
+                        <div class="absolute inset-0 flex flex-col items-center justify-center text-white">
+                            <p class="text-xl font-semibold">60% Off | Bloom Plant</p>
+                            <a class="link inter text-sm">Shop Now</a>
+                        </div>
+                    </div>
+                    <div class="relative rounded-xl overflow-hidden h-50">
+                        <img src="assets/deal-ana.png" class="w-full h-full object-cover brightness-75">
+                        <div class="absolute inset-0 flex flex-col items-center justify-center text-white">
+                            <p class="text-xl font-semibold">30% Off | Ana Plant</p>
+                            <a class="link inter text-sm">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative rounded-xl overflow-hidden col-span-2 h-full">
+                    <img src="assets/deal-zabo.png" class="w-full h-full object-cover brightness-75">
+                    <div class="absolute inset-0 flex flex-col items-center justify-center text-white">
+                        <p class="text-3xl text-4xl font-bold">25% Off | Zabo Plant</p>
+                        <a class="link inter text-xl">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="relative">
+            <img src="assets/news-letter-bg.png" class="w-full">
+            <div class="absolute inset-0 flex flex-col items-center justify-center">
+                <h1 class="text-5xl font-bold text-white">Join the colorful brunch</h1>
+                <fieldset class="fieldset inter mt-6">
+                    <div class="join">
+                        <input type="text" class="input join-item w-150 rounded-none" placeholder="Write email"/>
+                        <button class="btn bg-[#E95A08] join-item rounded-none">Subscribe</button>
+                    </div>
+                </fieldset>
+            </div>
+        </section>
+    </main>
+
+    <footer class="inter bg-white text-black/50 px-6 px-16 py-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 grid-cols-3 gap-8">
+            <div>
+                <img src="assets/logo.png">
+                <p class="mt-3">Indulge your senses with the <br>beauty and fragrance of our fresh <br>flower shop.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="space-y-2">
+                    <a href="#" class="block">Home</a>
+                    <a href="#" class="block">About Us</a>
+                    <a href="#" class="block">Blog</a>
+                    <a href="#" class="block">FAQ</a>
+                    <a href="#" class="block">Contact Us</a>
+                </div>
+                <div class="space-y-2">
+                    <a href="#" class="block">Features</a>
+                    <a href="#" class="block">Pricing</a>
+                    <a href="#" class="block">Privacy Policy</a>
+                    <a href="#" class="block">Terms of Service</a>
+                    <a href="#" class="block">Help Center</a>
+                </div>
+            </div>
+            <div class="flex items-start justify-end gap-4 text-2xl">
+                <a href="https://linkedin.com" target="_blank">
+                    <img src="assets/icon-linkedin.png" class="h-8 w-8">
+                </a>
+                <a href="https://x.com" target="_blank">
+                    <img src="assets/icon-twitter.png" class="h-8 w-8">
+                </a>
+                <a href="https://facebook.com" target="_blank">
+                    <img src="assets/icon-facebook.png" class="h-8 w-8">
+                </a>
+                <a href="https://youtube.com" target="_blank">
+                    <img src="assets/icon-youtube.png" class="h-8 w-8">
+                </a>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
